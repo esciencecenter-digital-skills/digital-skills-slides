@@ -84,6 +84,48 @@ Platforms like GitHub provide tools to manage software
 
 </div>
 
+==
+
+<!-- .slide: data-state="standard 10" -->
+
+## Issues
+
+![alt text](media/github_issues.png)
+
+
+note:
+- Manage bug reports, feature requests and future work with _issues_
+  - Use labels to categorize issues: "bug", "enhancement", "help wanted", ...
+  - [Example](https://github.com/esciencecenter-digital-skills/NEBULA/issues)
+
+==
+
+<!-- .slide: data-state="standard 10" -->
+
+## Mentions & referencing
+
+![alt text](media/notifications_and_referencing.png)
+
+note:
+- _Mentions & referencing_ make it easy to connect items and people
+  - Issues, pull requests and comments: #71 (creates a hyperlink and hovering
+    shows a popup summary)
+  - Collaborators with mentions: @JaroCamphuijsen (sends a notification, by default)
+
+==
+
+<!-- .slide: data-state="standard 10" -->
+
+## Project boards
+
+![alt text](media/gh_projects.png)
+
+note:
+- Manage software projects with _project boards_
+  - Overview of open issues, current work, planned work, etc.
+  - Different views available for backlog, progress board, etc.
+  - Combining multiple repositories is possible
+
 ===
 
 <!-- .slide: data-state="standard 10" -->
