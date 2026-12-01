@@ -67,22 +67,11 @@ Estimating the required effort for work items is useful to set priorities
 
 ## Managing a Collaborative Software Project
 
-<div style="font-size: smaller;">
+GitHub provides tools to manage the development process:
 
-Platforms like GitHub provide tools to manage software
-
-- Manage bug reports, feature requests and future work with _issues_
-  - Use labels to categorize issues: "bug", "enhancement", "help wanted", ..
-  - [Example](https://github.com/esciencecenter-digital-skills/NEBULA/issues)
-
-- _Notifications & referencing_ make it easy to reference
-  - Collaborators with mentions: @f-hafner
-  - Issues, pull requests and comments: #14 Some issue
-
-- Manage software projects with _project boards_
-  - Overview of open issues, current work, planned work, etc. Example
-
-</div>
+- **Issues** to document and streamline future work
+- **Mentions & referencing** to connect items and people
+- Manage software projects with **project boards**
 
 ==
 
@@ -95,7 +84,11 @@ Platforms like GitHub provide tools to manage software
 
 note:
 - Manage bug reports, feature requests and future work with _issues_
-  - Use labels to categorize issues: "bug", "enhancement", "help wanted", ...
+  - Use (customizable) labels to categorize issues:
+    - "bug",
+    - "enhancement",
+    - "help wanted",
+    - etc.
   - [Example](https://github.com/esciencecenter-digital-skills/NEBULA/issues)
 
 ==
@@ -135,17 +128,53 @@ note:
 <div style="font-size: smaller;">
 
 - This is about judging other people's software... 
-  - "Should we include package X as a dependency in our software?"
-
 - … but also important for developing our own software 
+- Software management plans
+
+</div>
+
+==
+
+<!-- .slide: data-state="standard 10" -->
+
+## "Should we depend on this?"
+
+![alt text](media/questionable_dependency.png)
+
+note:
+Checks:
+- it has a license! (But not a default open source license)
+- How recent was the last commit?
+- How many contributors/contributions?
+- Clear documentation?
+- Releases, tagged versions?
+- Public issue tracker?
+- Check for all the things you learned in this course
+
+==
+
+<!-- .slide: data-state="standard 10" -->
+
+## *Do to others as you would have them do*
+  **- Luke 6:31 NIV**
+
+note:
   - Provide contact information
   - Manage support, for instance with an issue tracker
   - Manage expectations: which platforms? What kind of support? How long?
 
-- Software management plans
+==
+
+<!-- .slide: data-state="standard 10" -->
+
+## Software management plans
+![alt text](media/smp_software_levels.png)
+
+  - https://smp.research.software/
   - 10.5281/zenodo.7038280 
 
-</div>
+note:
+Use software management plans to assess the level of management that is needed for your software.
 
 ===
 
@@ -156,19 +185,35 @@ note:
 <div style="font-size: smaller;">
 
 - Estimate time
+- Prioritize our work 
+- Time boxed sprints
+
+</div>
+
+==
+
+<!-- .slide: data-state="standard 10" -->
+
+## Estimate time
   - How much time do we have to resolve requirements (=issues)?
   - How much overall effort do we have available?
   - How long does each requirement need to resolve?
   - -> done by people doing the actual work; keep learning; do it as a team
 
-- Prioritize our work 
+==
+
+<!-- .slide: data-state="standard 10" -->
+
+## Prioritize our work 
   - Collaborators, researchers, Principle Investigators are all affected by project and may have different interests
   - MoSCoW method: Must have, Should have, Could have, Won't have ( 60% / 20% / 20% / 0% )
 
-- Sprints tie these things together
+==
+
+<!-- .slide: data-state="standard 10" -->
+
+## Sprints tie these things together
   - Work on agreed prioritized things for a given period (1w-1mo)
   - This can be a continuous process
-
-</div>
 
 ===
